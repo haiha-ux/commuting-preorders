@@ -2,6 +2,7 @@
 
 Code and Lean files for the paper *The probability that two random finite topologies commute is $2^{-\Theta(n)}$*.
 Preprint: [doi:10.5281/zenodo.24449621](https://doi.org/10.5281/zenodo.24449621).
+OEIS: the counts $t(n)$ and $c(n)$ are [A399775](https://oeis.org/A399775) and [A399085](https://oeis.org/A399085).
 The repository computes the exact numbers of commuting pairs of quasi-orders and of Alexandrov interior operators for $n\le 6$, checks them independently, tests the equal-layers family behind the lower bound, and formalises the structural statements in Lean 4 without Mathlib.
 
 ## Reproducing the paper
